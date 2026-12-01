@@ -571,7 +571,7 @@ $videos = [
 
                     <?php foreach ($topCareers as $index => $career): ?>
 
-                        <?php $careerIcons = ["▣", "▥", "</>"]; ?>
+                       <?php $careerIcons = ["📊", "📱", "🎨"]; ?>
 
                         <article class="career-card">
                             <div class="career-top">
